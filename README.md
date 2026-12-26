@@ -40,3 +40,7 @@ Leave it alone for 6 seconds and autopilot takes over.
 2. `shaders/ascii.frag` swaps every pixel for a letter. Brighter pixels get letters with more ink.
 3. `autopilot.py` holds the keyframes for the loop. Edit those to make your own.
 
+## Credit
+
+Remake of an eye I saw in [a TikTok by @dexx.tech](https://www.tiktok.com/@dexx.tech/video/7721436383604247839).
+I didn't have the original code, so this is written from scratch based on the video.
